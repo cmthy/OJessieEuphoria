@@ -195,4 +195,8 @@ function keyPressed() {
 
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
+    
+    // Tính lại kích thước camera khi xoay màn hình
+    vW = min(windowWidth * 0.9, 660);
+    vH = vW * (3/4);
 }
